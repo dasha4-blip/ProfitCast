@@ -6,73 +6,101 @@
 
 <meta name="theme-color" content="#f5fbff">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="ProfitCast — удалённая работа в сфере вебкам-стриминга для совершеннолетних. Условия и обучение.">
+<meta name="description" content="Веди прямые эфиры из дома вместе с ProfitCast. Общайся со зрителями, выбирай темы и готовься к первому эфиру с модератором.">
 <meta property="og:title" content="ProfitCast — Веди эфиры в своём ритме">
-<meta property="og:description" content="Удалённая работа в сфере прямых эфиров 18+">
+<meta property="og:description" content="Прямые эфиры из дома, общение со зрителями и поддержка модератора.">
 
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; script-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; script-src 'self'; worker-src blob:; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>ProfitCast — Веди эфиры в своём ритме</title>
-<link rel="preload" href="audio.webp" as="image">
-<link rel="preload" href="Inter.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="sky.webp" as="image">
+<link rel="preload" href="phones.webp" as="image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 42 42' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M5 18v6M13 11v20M21 5v32M29 12v18M37 18v6' transform='rotate(15 21 21)' stroke='%231474df' stroke-linecap='round' stroke-width='6'/%3E%3C/svg%3E">
 <link href="screen.css" rel="stylesheet">
 <script defer src="words.js"></script>
 <script defer src="app.js"></script>
+<script defer src="headphones.js"></script>
+<script defer src="flight.js"></script>
+<script defer src="motion.js"></script>
 </head>
 <body><noscript><p class="noscript">Для анкеты и перевода включите JavaScript. <a href="https://t.me/profitcast_official_online">Telegram</a></p></noscript>
 <div class="sky" id="home">
+<div class="air" aria-hidden="true"></div>
 <header class="wrap"><a class="brand" href="#home"><i class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></i>profitcast</a>
-<nav id="menu"><a href="#examples" data-t="nav1">Об эфирах</a><a href="#money" data-t="nav2">Доход</a><a href="#formats" data-t="nav3">Форматы</a><a href="#day" data-t="nav4">Первый день</a><a href="#faq" data-t="nav5">Вопросы</a><a href="#apply" class="only-mob" data-t="apply">Оставить заявку</a></nav>
+<nav id="menu"><a href="#examples" data-t="nav1">Об эфирах</a><a href="#money" data-t="nav2">Доход</a><a href="#formats" data-t="nav3">Работа из дома</a><a href="#day" data-t="nav4">Первый день</a><a href="#faq" data-t="nav5">Вопросы</a><a href="#apply" class="only-mob" data-t="apply">Оставить заявку</a></nav>
 <div class="tools"><label class="locale"><i data-icon="world"></i><select id="lang" aria-label="Язык / Language"><option value="ru">RU</option><option value="en">EN</option><option value="ro">RO</option><option value="es">ES</option></select><i data-icon="chev"></i></label><a class="btn black" href="https://t.me/profitcast_official_online" rel="noreferrer" target="_blank"><i data-icon="tg"></i><span data-t="chat">Написать нам</span></a>
 <button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Меню / Menu"><i data-icon="menu"></i></button></div>
 </header>
-<main class="wrap intro">
+<div class="wrap intro">
 <div class="lead">
-<div class="kicker"><b>18+</b> <span data-t="tag">Работа в вебкам-индустрии</span></div>
-<h1><span data-t="h1">Веди эфиры</span><em data-t="h2">в своём ритме</em></h1></div>
+<h1><span class="line"><span data-t="h1">Веди эфиры</span></span><span class="line lower"><em data-t="h2">в своём ритме</em></span></h1>
+</div>
 <div class="art"><div class="visual">
-<div class="wave" aria-hidden="true"></div><div class="ring"></div><div class="charm" aria-hidden="true"></div>
-<div class="rays"><i></i><i></i><i></i></div><div class="drop"></div>
-<img id="headset" fetchpriority="high" src="audio.webp" width="1254" height="1254" alt="">
-<div class="live" aria-hidden="true"><div class="mini"></div>LIVE</div>
+<svg class="orbit" aria-hidden="true" viewBox="0 0 640 640">
+<g transform="rotate(-27 320 320)">
+<ellipse class="arc" cx="320" cy="320" rx="347" ry="156"/>
+<ellipse class="comet" cx="320" cy="320" rx="347" ry="156" pathLength="100"/>
+<circle class="bead" r="4.3" cx="667" cy="320"/>
+<circle class="bead" r="2.7" cx="-27" cy="320"/>
+</g>
+</svg>
+<canvas class="wave" aria-hidden="true"></canvas>
+<div class="object">
+<canvas id="product" width="800" height="800" aria-hidden="true"></canvas>
+<img id="headset" fetchpriority="high" src="phones.webp" width="1040" height="1040" alt="">
+</div>
+<div class="live" aria-hidden="true"><span></span>LIVE</div>
 <div class="bubble" aria-hidden="true"><div id="chat-card"></div></div>
+<button id="motion" type="button" aria-label="Приостановить анимацию" aria-pressed="false">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path class="hold" d="M8.5 6v12M15.5 6v12"/><path class="play" d="m8 5 11 7-11 7Z"/></svg>
+</button>
 </div></div>
 <div class="pitch">
-<p data-t="lead">Удалённая работа в сфере вебкам-стриминга для совершеннолетних. Узнай о площадках, содержании эфиров и условиях до принятия решения.</p>
-<div class="actions"><a href="#apply" class="btn primary" data-t="apply">Оставить заявку</a><a href="#examples" class="btn ghost"><i data-icon="play"></i><span data-t="example">Пример эфира</span></a></div>
+<p data-t="lead">Выходи в прямой эфир из дома и общайся со зрителями о музыке, играх и путешествиях. Модератор ProfitCast поможет выбрать тему и настроить первую трансляцию.</p>
+<div class="actions"><a href="#apply" class="btn primary ts-button"><span data-t="apply">Оставить заявку</span><i data-icon="go"></i></a><a href="#examples" class="btn ghost"><i data-icon="play"></i><span data-t="example">Пример общения</span></a></div>
 <div class="notes"><span><i data-icon="calendar"></i><span data-t="note1">От 2 дней в неделю</span></span><i></i><span><i data-icon="pin"></i><span data-t="note2">Полностью онлайн</span></span></div></div>
-</main></div>
+</div>
+<a href="#stats" class="down" aria-label="Далее / Next"><i data-icon="down"></i></a>
+</div>
+<main id="stats">
 <div class="wrap stats">
 <div><b data-t="since">С 2018</b><span data-t="since2">работаем в стриминге</span></div>
-<div><b>100%</b><span data-t="countries">стран</span></div><div><b>4</b><span data-t="streamers">стримеров</span></div><div><b>18+</b><span data-t="platforms">платформы для эфиров</span></div></div>
+<div><b>100%</b><span data-t="countries">полностью удалённо</span></div><div><b>4</b><span data-t="streamers">языка сайта</span></div><div><b>5</b><span data-t="topicCount">тем для общения</span></div></div>
 <section class="wrap section" id="examples">
 <div class="pair"><div><h2 data-t="t0"></h2><p data-t="t00"></p></div>
 <div class="scroll"><button type="button" aria-label="Назад / Back" id="prev"><i data-icon="left"></i></button><button type="button" aria-label="Далее / Next" id="next"><i data-icon="right"></i></button></div></div>
 <div class="topics" role="group" aria-label="Темы / Topics"></div>
-<div class="sample"><div><small data-t="idea"></small><h3 id="subject"></h3><p id="question"></p></div><div class="replies"><strong><i data-icon="translate"></i><span data-t="sample"></span></strong><div id="replies"></div></div></div>
+<div class="sample" aria-live="polite"><div class="prompt"><small data-t="idea"></small><h3 id="subject"></h3><p id="question"></p></div><div class="replies"><strong><i data-icon="translate"></i><span data-t="sample"></span></strong><div id="replies"></div></div></div>
 </section>
-<section class="pay section" id="money"><div class="wrap">
-<h2 data-t="pay"></h2><p data-t="income"></p>
+<section class="pay section" id="money">
+<canvas class="frequency" aria-hidden="true"></canvas>
+<div class="wrap">
+<div class="pay-title"><h2 data-t="pay"></h2><p data-t="income"></p></div>
 <div class="cards"><article><h3 data-t="tr1"></h3><b>$15–30</b><p data-t="tr11"></p></article><article><h3 data-t="tr2"></h3><b>$50–80</b><p data-t="tr22"></p></article><article><h3 data-t="tr3"></h3><b>$20</b><p data-t="tr33"></p></article></div>
 <p class="info"><i data-icon="info"></i><span data-t="est"></span></p></div></section>
-<section class="wrap section" id="formats"><h2 data-t="where"></h2><p data-t="w"></p>
-<div class="homebox"><div><h3><span data-t="home"></span></h3><p data-t="homep"></p><ul><li data-t="home1"></li><li data-t="home2"></li><li data-t="home3"></li></ul></div><div class="homeill"><div class="homeglyph"><i data-icon="house"></i></div><strong data-t="remote"></strong></div></div></section>
-<section class="wrap section duo" id="day"><div><h2 data-t="d"></h2><p data-t="d0"></p><div class="duration"><div><small data-t="nav4"></small><h3 data-t="hrs"></h3></div><i data-icon="clock"></i></div></div>
+<section class="wrap section" id="formats">
+<div class="homeill"><img loading="lazy" src="studio.webp" width="1254" height="1254" alt=""><strong><i data-icon="house"></i><span data-t="remote"></span></strong></div>
+<div class="homebox"><h2 data-t="where"></h2><p data-t="w"></p><h3 data-t="home"></h3><p data-t="homep"></p><ul><li data-t="home1"></li><li data-t="home2"></li><li data-t="home3"></li></ul></div></section>
+<section class="wrap section duo" id="day"><div class="day-title"><h2 data-t="d"></h2><p data-t="d0"></p><div class="duration"><i class="dial" aria-hidden="true"></i><div><small data-t="nav4"></small><h3 data-t="hrs"></h3></div></div></div>
 <ol id="timeline"></ol></section>
+<div class="outro">
 <section class="section faq" id="faq"><div class="wrap duo"><div><h2 data-t="freq"></h2><p data-t="help"></p><a class="btn ghost" rel="noreferrer" target="_blank" href="https://t.me/profitcast_official_online"><i data-icon="tg"></i><span data-t="talk"></span></a></div><div class="questions"></div></div></section>
-<section id="apply" class="section"><div class="wrap duo">
-<div class="apply-text"><small data-t="adult"></small><h2 data-t="end"></h2><p data-t="endp"></p>
+<section id="apply" class="section"><div class="air" aria-hidden="true"></div><div class="wrap duo">
+<div class="apply-text"><h2 data-t="end"></h2><p data-t="endp"></p>
 <a class="contact" rel="noreferrer" target="_blank" href="https://t.me/profitcast_official_online"><i data-icon="tg"></i>@profitcast_official_online</a></div>
 <div class="form"><h3 data-t="apply"></h3><p data-t="demo"></p>
 <form id="local" autocomplete="off"><div class="fields">
-<label><span data-t="name"></span><input required maxlength="70" data-ph="ph1" type="text"></label><label><span data-t="age"></span><input type="number" placeholder="18+" min="18" max="120" required></label>
+<label><span data-t="name"></span><input required maxlength="70" data-ph="ph1" type="text"></label><label><span data-t="age"></span><input type="number" data-ph="minAge" min="18" max="120" required></label>
 <label><span data-t="country"></span><input type="text" data-ph="ph2" required maxlength="60"></label></div>
 <label>Telegram / WhatsApp<input data-ph="ph3" required maxlength="100"></label>
 <label><span data-t="about"></span><textarea rows="3" maxlength="400" data-ph="ph4"></textarea></label>
-<label class="consent"><input type="checkbox" required><span data-t="confirmage"></span></label>
 <button type="submit" class="btn primary" id="prepare" data-t="send" disabled></button></form>
 <div id="thanks" hidden role="status"><h3 data-t="sent"></h3><p data-t="sentp"></p><textarea id="draft" readonly rows="6" aria-label="Telegram"></textarea><a id="open-tg" class="btn primary" target="_blank" rel="noreferrer" data-t="sendtg"></a><div class="finish-actions"><button id="copy" class="btn ghost" type="button" data-t="copy"></button><button id="restart" class="btn ghost" type="button" data-t="again"></button></div><p id="copy-status" aria-live="polite"></p></div>
 </div></div></section>
+<div class="flight" aria-hidden="true">
+<svg viewBox="0 0 640 360" preserveAspectRatio="none"><path pathLength="1" d="M-20 240C65 279 230 348 220 189C213 84 54 161 153 240C274 338 391 212 555 151"/></svg>
+<canvas width="620" height="620"></canvas></div>
+</div>
+</main>
 <footer class="wrap"><a href="#home" class="brand"><i class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></i>profitcast</a><span>© 2026 ProfitCast</span><button id="policy" data-t="privacy"></button><a href="https://t.me/profitcast_official_online" rel="noreferrer" target="_blank">Telegram</a><a href="#home" data-t="up"></a></footer>
 <dialog id="privacy"><h3 data-t="privacy"></h3><p data-t="privacyText"></p><form method="dialog"><button class="btn black" value="close" data-t="close"></button></form></dialog>
 </body></html>

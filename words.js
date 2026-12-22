@@ -43,12 +43,6 @@ const lexicon={
     "Scrie-ne",
     "Escríbenos"
   ],
-  "tag": [
-    "Работа в вебкам-индустрии",
-    "Adult webcam industry",
-    "Industria webcam pentru adulți",
-    "Industria webcam para adultos"
-  ],
   "h1": [
     "Веди эфиры",
     "Go live",
@@ -62,10 +56,10 @@ const lexicon={
     "a tu ritmo"
   ],
   "lead": [
-    "ProfitCast — удалённая работа в сфере вебкам-стриминга для совершеннолетних. Модератор помогает на старте. Узнай о площадках, содержании эфиров и условиях до принятия решения.",
-    "ProfitCast offers remote work in the adult webcam industry. A moderator assists you at the start. Learn about platforms, stream content and terms before deciding.",
-    "ProfitCast oferă muncă la distanță în industria webcam pentru adulți. Un moderator te ajută la început. Află detaliile despre platforme, conținut și condiții înainte de a decide.",
-    "ProfitCast ofrece trabajo remoto en la industria webcam para adultos. Un moderador te ayuda al inicio. Infórmate sobre las plataformas, el contenido y las condiciones antes de decidir."
+    "Выходи в прямой эфир из дома и общайся со зрителями о музыке, играх и путешествиях. Модератор ProfitCast поможет выбрать тему и настроить первую трансляцию.",
+    "Go live from home and chat with viewers about music, games and travel. A ProfitCast moderator will help you pick a topic and set up your first stream.",
+    "Transmite în direct de acasă și discută cu spectatorii despre muzică, jocuri și călătorii. Un moderator ProfitCast te va ajuta să alegi o temă și să pregătești prima transmisiune.",
+    "Emite en directo desde casa y charla con tu audiencia sobre música, videojuegos y viajes. Un moderador de ProfitCast te ayudará a elegir un tema y a preparar tu primera emisión."
   ],
   "example": [
     "Пример общения",
@@ -109,12 +103,6 @@ const lexicon={
     "limbi ale site-ului",
     "idiomas del sitio"
   ],
-  "platforms": [
-    "только совершеннолетние",
-    "adults only",
-    "doar adulți",
-    "solo adultos"
-  ],
   "t0": [
     "Темы для ~общения",
     "Conversation ~topics",
@@ -122,10 +110,10 @@ const lexicon={
     "Temas de ~conversación"
   ],
   "t00": [
-    "Это иллюстрации общения с аудиторией, а не описание всех обязанностей. Реальный формат эфиров и границы контента уточни до начала работы.",
-    "These examples illustrate audience conversation only. Confirm the full work duties and content boundaries before starting.",
-    "Exemplele ilustrează doar conversația cu publicul. Confirmă toate sarcinile și limitele de conținut înainte de a începe.",
-    "Estos ejemplos solo ilustran conversaciones. Confirma todas las tareas y los límites del contenido antes de empezar."
+    "Выбери тему и посмотри, с какого вопроса можно начать разговор. В примерах видно, как работает перевод в чате.",
+    "Pick a topic to see how to start a conversation. Each example shows how chat translation works.",
+    "Alege o temă și vezi cu ce întrebare poți începe conversația. Exemplele îți arată cum funcționează traducerea în chat.",
+    "Elige un tema y descubre cómo empezar la conversación. Los ejemplos muestran cómo funciona la traducción en el chat."
   ],
   "idea": [
     "Идея для эфира",
@@ -277,12 +265,6 @@ const lexicon={
     "Scrie pe Telegram",
     "Escribir por Telegram"
   ],
-  "adult": [
-    "Кандидатам от 18 лет",
-    "Applicants aged 18+",
-    "Pentru candidați de minimum 18 ani",
-    "Para candidatos mayores de 18 años"
-  ],
   "end": [
     "Обсудим ~первый эфир?",
     "Let’s discuss ~your first stream",
@@ -296,7 +278,7 @@ const lexicon={
     "Pregunta al responsable por las condiciones y las tareas antes del primer directo."
   ],
   "demo": [
-    "Анкета подготовит сообщение для Telegram. Ты сама проверишь текст и отправишь его в чат.",
+    "Анкета подготовит сообщение для Telegram. Проверь текст и отправь его в чат.",
     "The form prepares a Telegram message. Review the text and send it yourself.",
     "Formularul pregătește un mesaj pentru Telegram. Verifică textul și trimite-l tu.",
     "El formulario prepara un mensaje para Telegram. Revísalo y envíalo tú."
@@ -348,12 +330,6 @@ const lexicon={
     "Experience, questions or preferences",
     "Experiență, întrebări sau preferințe",
     "Experiencia, preguntas o preferencias"
-  ],
-  "confirmage": [
-    "Мне исполнилось 18 лет, и я понимаю, что речь идёт о работе в вебкам-индустрии. Я согласна передать указанные данные в Telegram.",
-    "I am 18 or older, understand this is adult webcam work and agree to share the information through Telegram.",
-    "Am cel puțin 18 ani, înțeleg că este muncă în industria webcam pentru adulți și accept să transmit datele prin Telegram.",
-    "Tengo al menos 18 años, entiendo que se trata de trabajo en la industria webcam para adultos y acepto compartir los datos por Telegram."
   ],
   "send": [
     "Подготовить заявку",
@@ -458,10 +434,10 @@ const lexicon={
     "Sí. Acuerda un horario con el responsable y reserva al menos dos días por semana."
   ],
   "q3": [
-    "Нужен ли опыт работы в кадре?",
-    "Do I need on-camera experience?",
-    "Am nevoie de experiență în fața camerei?",
-    "¿Necesito experiencia ante la cámara?"
+    "Нужен ли опыт ведения эфиров?",
+    "Do I need streaming experience?",
+    "Am nevoie de experiență în transmisiuni live?",
+    "¿Necesito experiencia haciendo directos?"
   ],
   "a3": [
     "Можно начать с нуля. Перед первым выходом в эфир модератор покажет, как устроена трансляция.",
@@ -506,16 +482,16 @@ const lexicon={
     "Sí. Antes de decidir, pregunta por las plataformas, el público, las tareas, los límites y el cálculo de los pagos."
   ],
   "q7": [
-    "Какой формат работы на самом деле?",
-    "What is the actual type of work?",
-    "Care este formatul real de lucru?",
-    "¿Cuál es el formato real del trabajo?"
+    "Как поддержать разговор со зрителями?",
+    "How do I keep the conversation going?",
+    "Cum pot menține conversația cu spectatorii?",
+    "¿Cómo mantengo la conversación con el público?"
   ],
   "a7": [
-    "ProfitCast работает в сфере вебкам для взрослых (18+). До согласия на работу уточни у менеджера названия площадок, содержание эфиров, правила, личные границы и условия выплат. Ты можешь отказаться до начала сотрудничества.",
-    "ProfitCast operates in the adult webcam industry (18+). Before agreeing to work, ask for platform names, stream content, rules, personal boundaries and payment terms. You can decline before starting.",
-    "ProfitCast activează în industria webcam pentru adulți (18+). Înainte de a accepta, cere numele platformelor, conținutul transmisiunilor, regulile, limitele și condițiile de plată. Poți refuza înainte de a începe.",
-    "ProfitCast opera en la industria webcam para adultos (18+). Antes de aceptar, pregunta por las plataformas, el contenido, las reglas, los límites personales y el pago. Puedes rechazar la oferta antes de empezar."
+    "Начни с любимой песни или недавнего путешествия. Спроси, что слушают зрители или куда они хотят поехать. Выбери один из ответов в чате и задай уточняющий вопрос.",
+    "Start with a favorite song or a recent trip. Ask viewers what they listen to or where they would like to go. Pick a reply from the chat and ask a follow-up question.",
+    "Începe cu o melodie preferată sau cu o călătorie recentă. Întreabă spectatorii ce ascultă sau unde ar vrea să meargă. Alege un răspuns din chat și cere mai multe detalii.",
+    "Empieza hablando de una canción que te guste o de un viaje reciente. Pregunta qué escuchan los espectadores o adónde les gustaría viajar. Elige una respuesta del chat y haz otra pregunta al respecto."
   ],
   "d1": [
     "Знакомство с модератором",
@@ -576,5 +552,17 @@ const lexicon={
     "About 2 hours",
     "Circa 2 ore",
     "Unas 2 horas"
+  ],
+  "topicCount": [
+    "тем для общения",
+    "conversation topics",
+    "teme de conversație",
+    "temas de conversación"
+  ],
+  "minAge": [
+    "От 18",
+    "Min. 18",
+    "Min. 18",
+    "Mín. 18"
   ]
 };
